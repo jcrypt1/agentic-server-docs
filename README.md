@@ -125,6 +125,17 @@ You're the tech lead. Agents are your team.
 
 ---
 
+## Documentation
+
+| Document | Description |
+|----------|-------------|
+| [Architecture Deep Dive](ARCHITECTURE.md) | Technical architecture and design decisions |
+| [Workflow Examples](WORKFLOWS.md) | How different issue types flow through the system |
+| [Failure Handling](FAILURE-HANDLING.md) | Error recovery, retries, and self-healing |
+| [Diagrams](diagrams/README.md) | Visual architecture diagrams (Mermaid) |
+
+---
+
 ## Contact
 
 **Jarrett Vick**  
